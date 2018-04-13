@@ -24,8 +24,8 @@
 `<clientVia viaUri="https://webservices.kvk.nl/postbus1" />`
 
 8. Verander hier de waarde van viaUri naar de Preproductie of Productie URL.
-Preproductie Url: https://webservices.preprod.kvk.nl/postbus1
-Productie Url: https://webservices.kvk.nl/postbus1
+- Preproductie Url: https://webservices.preprod.kvk.nl/postbus1
+- Productie Url: https://webservices.kvk.nl/postbus1
 
 
 ## Het omzetten van de URL naar preproductie/productie vv. voor 2.5
