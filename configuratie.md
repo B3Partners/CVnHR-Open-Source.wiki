@@ -8,16 +8,19 @@
 2. Ga naar de volgende directory: C:\inetpub\wwwroot\NhrApp\Config.
 3. In deze directory staat de volgende file: system.serviceModel.behaviors.config.
 4. Open deze file als administrator in Notepad (of iets anders).
-5. In deze file staat het volgende blok text (onder de clientCertificate):
-<serviceCertificate>
-          <authentication certificateValidationMode="None" />
-          <defaultCertificate findValue="297F6B87881F528E172F291F845EDCCF4CD73E6E" storeLocation="LocalMachine"
-                              storeName="My" x509FindType="FindByThumbprint" />
-</serviceCertificate>
+5. In deze file staat het volgende blok text (onder de clientCertificate **Deze niet aanpassen**):
+
+`<serviceCertificate>`
+           `<authentication certificateValidationMode="None" />`
+           `<defaultCertificate findValue="297F6B87881F528E172F291F845EDCCF4CD73E6E" storeLocation="LocalMachine"`
+                               `storeName="My" x509FindType="FindByThumbprint" />`
+`</serviceCertificate>`
 6. Verander hier de waarde van findValue naar de thumbprint waarde(zie hierboven) van het certificaat (Preproductie of Productie) dat gebruikt wordt. 
+
 7. Onder dit blok text staat het volgende:
-<!-- KvK v2.5 Preprod: https://webservices.preprod.kvk.nl/postbus1" -->
-<clientVia viaUri="https://webservices.kvk.nl/postbus1" />
+
+`<!-- KvK v2.5 Preprod: https://webservices.preprod.kvk.nl/postbus1" -->`
+`<clientVia viaUri="https://webservices.kvk.nl/postbus1" />`
 8. Verander hier de waarde van viaUri naar de Preproductie of Productie URL.
 Preproductie Url: https://webservices.preprod.kvk.nl/postbus1
 Productie Url: https://webservices.kvk.nl/postbus1
