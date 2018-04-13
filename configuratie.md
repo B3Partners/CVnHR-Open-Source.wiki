@@ -8,7 +8,7 @@
 2. Ga naar de volgende directory: C:\inetpub\wwwroot\NhrApp\Config.
 3. In deze directory staat de volgende file: system.serviceModel.behaviors.config.
 4. Open deze file als administrator in Notepad (of iets anders).
-5. In deze file staat het volgende blok text (onder de clientCertificate **Deze niet aanpassen**):
+5. In deze file staat het volgende blok text (**De clientCertificate niet aanpassen**):
 
 `<serviceCertificate>`
            `<authentication certificateValidationMode="None" />`
